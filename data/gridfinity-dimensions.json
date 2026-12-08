@@ -1,0 +1,116 @@
+{
+  "id": "gridfinity-dimensions",
+  "title": "Gridfinity Dimensions & Tolerance Reference Chart (mm & inches)",
+  "canonicalUrl": "https://solosaas.top/gridfinity-dimensions-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Official 42 mm Gridfinity pitch dimensions, 7 mm height units, bin clearance (41.5 mm), stacking lip height (4.4 mm), baseplate height (4.65 mm), and 6x2 mm magnet / M3 screw mounting specs in millimeters and inches.",
+  "sources": [
+    "https://gridfinity.xyz/specification/",
+    "https://github.com/stu142/Gridfinity-Documentation"
+  ],
+  "rowCount": 10,
+  "rows": [
+    {
+      "units": "1u",
+      "grid_pitch_mm": 42,
+      "grid_pitch_in": 1.654,
+      "bin_outer_mm": 41.5,
+      "bin_outer_in": 1.634,
+      "baseplate_mm": 42,
+      "bin_height_no_lip_mm": 7,
+      "bin_height_with_lip_mm": 11.4
+    },
+    {
+      "units": "2u",
+      "grid_pitch_mm": 84,
+      "grid_pitch_in": 3.307,
+      "bin_outer_mm": 83.5,
+      "bin_outer_in": 3.287,
+      "baseplate_mm": 84,
+      "bin_height_no_lip_mm": 14,
+      "bin_height_with_lip_mm": 18.4
+    },
+    {
+      "units": "3u",
+      "grid_pitch_mm": 126,
+      "grid_pitch_in": 4.961,
+      "bin_outer_mm": 125.5,
+      "bin_outer_in": 4.941,
+      "baseplate_mm": 126,
+      "bin_height_no_lip_mm": 21,
+      "bin_height_with_lip_mm": 25.4
+    },
+    {
+      "units": "4u",
+      "grid_pitch_mm": 168,
+      "grid_pitch_in": 6.614,
+      "bin_outer_mm": 167.5,
+      "bin_outer_in": 6.594,
+      "baseplate_mm": 168,
+      "bin_height_no_lip_mm": 28,
+      "bin_height_with_lip_mm": 32.4
+    },
+    {
+      "units": "5u",
+      "grid_pitch_mm": 210,
+      "grid_pitch_in": 8.268,
+      "bin_outer_mm": 209.5,
+      "bin_outer_in": 8.248,
+      "baseplate_mm": 210,
+      "bin_height_no_lip_mm": 35,
+      "bin_height_with_lip_mm": 39.4
+    },
+    {
+      "units": "6u",
+      "grid_pitch_mm": 252,
+      "grid_pitch_in": 9.921,
+      "bin_outer_mm": 251.5,
+      "bin_outer_in": 9.902,
+      "baseplate_mm": 252,
+      "bin_height_no_lip_mm": 42,
+      "bin_height_with_lip_mm": 46.4
+    },
+    {
+      "units": "7u",
+      "grid_pitch_mm": 294,
+      "grid_pitch_in": 11.575,
+      "bin_outer_mm": 293.5,
+      "bin_outer_in": 11.555,
+      "baseplate_mm": 294,
+      "bin_height_no_lip_mm": 49,
+      "bin_height_with_lip_mm": 53.4
+    },
+    {
+      "units": "8u",
+      "grid_pitch_mm": 336,
+      "grid_pitch_in": 13.228,
+      "bin_outer_mm": 335.5,
+      "bin_outer_in": 13.209,
+      "baseplate_mm": 336,
+      "bin_height_no_lip_mm": 56,
+      "bin_height_with_lip_mm": 60.4
+    },
+    {
+      "units": "9u",
+      "grid_pitch_mm": 378,
+      "grid_pitch_in": 14.882,
+      "bin_outer_mm": 377.5,
+      "bin_outer_in": 14.862,
+      "baseplate_mm": 378,
+      "bin_height_no_lip_mm": 63,
+      "bin_height_with_lip_mm": 67.4
+    },
+    {
+      "units": "10u",
+      "grid_pitch_mm": 420,
+      "grid_pitch_in": 16.535,
+      "bin_outer_mm": 419.5,
+      "bin_outer_in": 16.516,
+      "baseplate_mm": 420,
+      "bin_height_no_lip_mm": 70,
+      "bin_height_with_lip_mm": 74.4
+    }
+  ]
+}

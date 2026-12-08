@@ -1,0 +1,13 @@
+material,nominal_thickness,actual_mm,actual_in,tolerance_note,common_use
+Baltic Birch Plywood (3-ply),1/8 in (3 mm),3.0,0.118,+/- 0.2 mm,"Laser-cut boxes, coasters, inlays"
+Baltic Birch Plywood (5-ply),1/4 in (6 mm),6.0,0.236,+/- 0.3 mm,"Heavy laser boxes, drawer bottoms, jigs"
+Baltic Birch Plywood (7-ply),3/8 in (9 mm),9.0,0.354,+/- 0.3 mm,"Small cabinet backs, shop fixtures"
+Baltic Birch Plywood (9-ply),1/2 in (12 mm),12.0,0.472,+/- 0.4 mm,"Drawer boxes, CNC parts, shelving"
+Baltic Birch Plywood (13-ply),3/4 in (18 mm),18.0,0.709,+/- 0.5 mm,"Cabinet carcasses, workbenches"
+US Softwood / Sanded Plywood,1/4 in,5.2 - 5.9,0.205 - 0.234,Varies by mill (PS 1-19),"Underlayment, non-structural backing"
+US Softwood / Sanded Plywood,1/2 in,11.9,0.469 (15/32 in),1/32 in undersize vs nominal,"Sheathing, utility panels"
+US Softwood / Sanded Plywood,3/4 in,18.3,0.719 (23/32 in),1/32 in undersize vs nominal,"Cabinets, subfloors, dadoes"
+MDF (Medium Density Fiberboard),1/8 in (3 mm),3.0 - 3.2,0.118 - 0.125,+/- 0.15 mm (very consistent),"Laser templates, backing boards"
+Cast Acrylic Sheet (Cell Cast),1/8 in (3 mm),2.7 - 3.3,0.106 - 0.130,+/- 10% (ASTM D4802),"Laser engraving, frosted signs, boxes"
+Extruded Acrylic Sheet,1/8 in (3 mm),2.85 - 3.15,0.112 - 0.124,+/- 5% (tighter tolerance),"Tight-fit finger joints, glazing"
+Cast Acrylic Sheet (Cell Cast),1/4 in (6 mm),5.4 - 6.6,0.213 - 0.260,+/- 10% (measure with calipers),"Awards, thick signage, display risers"

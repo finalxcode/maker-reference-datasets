@@ -1,0 +1,12 @@
+thread_size,insert_od_mm,recommended_hole_mm,min_hole_depth_mm,min_boss_od_mm,soldering_temp_c
+M2 x 0.4,3.5,3.2,5.0,6.4,200 - 220 (PLA) / 240 - 260 (PETG/ABS)
+M2.5 x 0.45,4.6,4.0,5.5,7.2,200 - 220 (PLA) / 240 - 260 (PETG/ABS)
+M3 x 0.5 (Standard),4.6,4.0,6.7,8.0,200 - 220 (PLA) / 240 - 260 (PETG/ABS)
+M3 x 0.5 (Voron M3x5x4),5.0,4.7,5.5,8.5,240 - 260 (ABS/ASA)
+M4 x 0.7,6.3,5.6,9.1,10.0,210 - 230 (PLA) / 250 - 270 (PETG/ABS)
+M5 x 0.8,7.1,6.4,10.5,11.5,210 - 230 (PLA) / 250 - 270 (PETG/ABS)
+M6 x 1.0,8.7,8.0,13.7,14.5,220 - 240 (PLA) / 260 - 280 (PETG/ABS)
+#4-40 UNC,4.6,4.0,6.7,8.0,200 - 220 (PLA) / 240 - 260 (PETG/ABS)
+#6-32 UNC,5.6,5.0,7.6,9.2,210 - 230 (PLA) / 250 - 270 (PETG/ABS)
+#8-32 UNC,6.3,5.6,9.1,10.0,210 - 230 (PLA) / 250 - 270 (PETG/ABS)
+1/4-20 UNC,8.7,8.0,13.7,14.5,220 - 240 (PLA) / 260 - 280 (PETG/ABS)

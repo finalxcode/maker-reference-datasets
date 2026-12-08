@@ -1,0 +1,96 @@
+{
+  "id": "us-self-employment-tax-2026",
+  "title": "2026 US 1099 Self-Employment Tax Reference Table (Schedule SE, Single Filer)",
+  "canonicalUrl": "https://solosaas.top/self-employment-tax-rates-2026/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Exact 2026 US Schedule SE self-employment tax breakdown (92.35% net earnings factor, 12.4% Social Security up to $184,500 wage base, 2.9% Medicare, 0.9% Additional Medicare over $200,000 Single, 50% SE deduction, and quarterly estimates) across net profit levels from $10,000 to $250,000.",
+  "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+    "https://www.ssa.gov/oact/cola/cbb.html"
+  ],
+  "rowCount": 8,
+  "rows": [
+    {
+      "net_profit_usd": 10000,
+      "se_taxable_earnings_usd": 9235,
+      "social_security_tax_usd": 1145.14,
+      "medicare_tax_usd": 267.82,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 1412.96,
+      "se_deduction_usd": 706.48,
+      "quarterly_se_estimate_usd": 353.24
+    },
+    {
+      "net_profit_usd": 25000,
+      "se_taxable_earnings_usd": 23087.5,
+      "social_security_tax_usd": 2862.85,
+      "medicare_tax_usd": 669.54,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 3532.39,
+      "se_deduction_usd": 1766.2,
+      "quarterly_se_estimate_usd": 883.1
+    },
+    {
+      "net_profit_usd": 50000,
+      "se_taxable_earnings_usd": 46175,
+      "social_security_tax_usd": 5725.7,
+      "medicare_tax_usd": 1339.08,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 7064.78,
+      "se_deduction_usd": 3532.39,
+      "quarterly_se_estimate_usd": 1766.2
+    },
+    {
+      "net_profit_usd": 75000,
+      "se_taxable_earnings_usd": 69262.5,
+      "social_security_tax_usd": 8588.55,
+      "medicare_tax_usd": 2008.61,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 10597.16,
+      "se_deduction_usd": 5298.58,
+      "quarterly_se_estimate_usd": 2649.29
+    },
+    {
+      "net_profit_usd": 100000,
+      "se_taxable_earnings_usd": 92350,
+      "social_security_tax_usd": 11451.4,
+      "medicare_tax_usd": 2678.15,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 14129.55,
+      "se_deduction_usd": 7064.78,
+      "quarterly_se_estimate_usd": 3532.39
+    },
+    {
+      "net_profit_usd": 150000,
+      "se_taxable_earnings_usd": 138525,
+      "social_security_tax_usd": 17177.1,
+      "medicare_tax_usd": 4017.23,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 21194.33,
+      "se_deduction_usd": 10597.17,
+      "quarterly_se_estimate_usd": 5298.58
+    },
+    {
+      "net_profit_usd": 200000,
+      "se_taxable_earnings_usd": 184700,
+      "social_security_tax_usd": 22878,
+      "medicare_tax_usd": 5356.3,
+      "add_medicare_tax_usd": 0,
+      "total_se_tax_usd": 28234.3,
+      "se_deduction_usd": 14117.15,
+      "quarterly_se_estimate_usd": 7058.58
+    },
+    {
+      "net_profit_usd": 250000,
+      "se_taxable_earnings_usd": 230875,
+      "social_security_tax_usd": 22878,
+      "medicare_tax_usd": 6695.38,
+      "add_medicare_tax_usd": 277.88,
+      "total_se_tax_usd": 29851.26,
+      "se_deduction_usd": 14786.69,
+      "quarterly_se_estimate_usd": 7462.82
+    }
+  ]
+}

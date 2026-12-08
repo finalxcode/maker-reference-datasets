@@ -1,0 +1,56 @@
+{
+  "id": "3d-printer-nozzle-sizes",
+  "title": "3D Printer Nozzle Size, Layer Height & Line Width Chart (0.2 mm – 1.0 mm)",
+  "canonicalUrl": "https://solosaas.top/heat-set-insert-nozzle-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Recommended minimum/optimal/maximum layer heights (25%–75% rule), line widths, relative print speed, and best use cases for 0.2, 0.4, 0.6, 0.8, and 1.0 mm FDM nozzles.",
+  "sources": [
+    "https://help.prusa3d.com/article/different-nozzle-types_2193",
+    "https://wiki.bambulab.com/en/general/filament-guide-material-table"
+  ],
+  "rowCount": 5,
+  "rows": [
+    {
+      "nozzle_mm": "0.2",
+      "min_layer_mm": "0.05",
+      "optimal_layer_mm": "0.08 - 0.10",
+      "max_layer_mm": "0.14",
+      "line_width_mm": "0.20 - 0.24",
+      "best_for": "Tabletop miniatures, fine QR codes, tiny text"
+    },
+    {
+      "nozzle_mm": "0.4",
+      "min_layer_mm": "0.10",
+      "optimal_layer_mm": "0.16 - 0.20",
+      "max_layer_mm": "0.30",
+      "line_width_mm": "0.42 - 0.45",
+      "best_for": "All-purpose default: lithophanes, keychains, Gridfinity"
+    },
+    {
+      "nozzle_mm": "0.6",
+      "min_layer_mm": "0.15",
+      "optimal_layer_mm": "0.24 - 0.36",
+      "max_layer_mm": "0.45",
+      "line_width_mm": "0.62 - 0.68",
+      "best_for": "2x faster functional bins, carbon-fiber / wood / glow filaments"
+    },
+    {
+      "nozzle_mm": "0.8",
+      "min_layer_mm": "0.20",
+      "optimal_layer_mm": "0.32 - 0.48",
+      "max_layer_mm": "0.60",
+      "line_width_mm": "0.84 - 0.92",
+      "best_for": "Large organizers, vase-mode planters, rapid prototypes"
+    },
+    {
+      "nozzle_mm": "1.0",
+      "min_layer_mm": "0.25",
+      "optimal_layer_mm": "0.40 - 0.60",
+      "max_layer_mm": "0.75",
+      "line_width_mm": "1.05 - 1.15",
+      "best_for": "Architectural drafts, ultra-thick vase mode (high-flow hotend required)"
+    }
+  ]
+}

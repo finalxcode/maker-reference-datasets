@@ -1,0 +1,104 @@
+{
+  "id": "heat-set-insert-sizes",
+  "title": "Brass Heat-Set Insert Hole Size & Boss Chart for 3D Printing (Metric & Imperial)",
+  "canonicalUrl": "https://solosaas.top/heat-set-insert-nozzle-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Recommended 3D-printed pilot hole diameters, minimum hole depth, and minimum outer boss diameters for M2–M6 and #4-40–1/4-20 brass heat-set threaded inserts.",
+  "sources": [
+    "https://www.cnckitchen.com/blog/tipps-amp-tricks-fr-gewindeeinstze-im-3d-druck-3a9w4",
+    "https://www.mcmaster.com/products/heat-set-inserts/"
+  ],
+  "rowCount": 11,
+  "rows": [
+    {
+      "thread_size": "M2 x 0.4",
+      "insert_od_mm": "3.5",
+      "recommended_hole_mm": "3.2",
+      "min_hole_depth_mm": "5.0",
+      "min_boss_od_mm": "6.4",
+      "soldering_temp_c": "200 - 220 (PLA) / 240 - 260 (PETG/ABS)"
+    },
+    {
+      "thread_size": "M2.5 x 0.45",
+      "insert_od_mm": "4.6",
+      "recommended_hole_mm": "4.0",
+      "min_hole_depth_mm": "5.5",
+      "min_boss_od_mm": "7.2",
+      "soldering_temp_c": "200 - 220 (PLA) / 240 - 260 (PETG/ABS)"
+    },
+    {
+      "thread_size": "M3 x 0.5 (Standard)",
+      "insert_od_mm": "4.6",
+      "recommended_hole_mm": "4.0",
+      "min_hole_depth_mm": "6.7",
+      "min_boss_od_mm": "8.0",
+      "soldering_temp_c": "200 - 220 (PLA) / 240 - 260 (PETG/ABS)"
+    },
+    {
+      "thread_size": "M3 x 0.5 (Voron M3x5x4)",
+      "insert_od_mm": "5.0",
+      "recommended_hole_mm": "4.7",
+      "min_hole_depth_mm": "5.5",
+      "min_boss_od_mm": "8.5",
+      "soldering_temp_c": "240 - 260 (ABS/ASA)"
+    },
+    {
+      "thread_size": "M4 x 0.7",
+      "insert_od_mm": "6.3",
+      "recommended_hole_mm": "5.6",
+      "min_hole_depth_mm": "9.1",
+      "min_boss_od_mm": "10.0",
+      "soldering_temp_c": "210 - 230 (PLA) / 250 - 270 (PETG/ABS)"
+    },
+    {
+      "thread_size": "M5 x 0.8",
+      "insert_od_mm": "7.1",
+      "recommended_hole_mm": "6.4",
+      "min_hole_depth_mm": "10.5",
+      "min_boss_od_mm": "11.5",
+      "soldering_temp_c": "210 - 230 (PLA) / 250 - 270 (PETG/ABS)"
+    },
+    {
+      "thread_size": "M6 x 1.0",
+      "insert_od_mm": "8.7",
+      "recommended_hole_mm": "8.0",
+      "min_hole_depth_mm": "13.7",
+      "min_boss_od_mm": "14.5",
+      "soldering_temp_c": "220 - 240 (PLA) / 260 - 280 (PETG/ABS)"
+    },
+    {
+      "thread_size": "#4-40 UNC",
+      "insert_od_mm": "4.6",
+      "recommended_hole_mm": "4.0",
+      "min_hole_depth_mm": "6.7",
+      "min_boss_od_mm": "8.0",
+      "soldering_temp_c": "200 - 220 (PLA) / 240 - 260 (PETG/ABS)"
+    },
+    {
+      "thread_size": "#6-32 UNC",
+      "insert_od_mm": "5.6",
+      "recommended_hole_mm": "5.0",
+      "min_hole_depth_mm": "7.6",
+      "min_boss_od_mm": "9.2",
+      "soldering_temp_c": "210 - 230 (PLA) / 250 - 270 (PETG/ABS)"
+    },
+    {
+      "thread_size": "#8-32 UNC",
+      "insert_od_mm": "6.3",
+      "recommended_hole_mm": "5.6",
+      "min_hole_depth_mm": "9.1",
+      "min_boss_od_mm": "10.0",
+      "soldering_temp_c": "210 - 230 (PLA) / 250 - 270 (PETG/ABS)"
+    },
+    {
+      "thread_size": "1/4-20 UNC",
+      "insert_od_mm": "8.7",
+      "recommended_hole_mm": "8.0",
+      "min_hole_depth_mm": "13.7",
+      "min_boss_od_mm": "14.5",
+      "soldering_temp_c": "220 - 240 (PLA) / 260 - 280 (PETG/ABS)"
+    }
+  ]
+}

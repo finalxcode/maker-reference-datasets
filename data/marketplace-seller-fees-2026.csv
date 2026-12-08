@@ -1,0 +1,9 @@
+platform,listing_fee,commission_rate,payment_processing,fees_on_shipping,fee_on_50_item_plus_8_ship_usd
+"eBay (US, most categories)","250 free/mo, then $0.35",13.6% + $0.40 (> $10),Included,Yes,8.29
+Etsy (US),$0.20,"6.5% (+15% or 12% Offsite Ads if attributed, $100 cap)",3% + $0.25,Yes,5.96
+Poshmark (US),$0,20% ($15+) or $2.95 (<$15),Included,No (buyer pays label),10
+Mercari (US),$0,10%,Included,Yes,5.8
+Facebook Marketplace (US shipped),$0,10% ($0.80 min),Included,Yes,5.8
+"Whatnot (US, entry Fashion)",$0,8% (item only),2.9% + $0.30 (total),Processing only,5.98
+Depop (US),$0,0%,3.3% + $0.45,Processing only,2.36
+Vinted,$0,0%,$0 (buyer pays protection),No,0

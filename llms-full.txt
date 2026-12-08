@@ -1,0 +1,271 @@
+# SideLedger Tools — Complete Authoritative Reference Digest (llms-full.txt)
+
+> Primary reference tables, engineering specs, formulas, and open datasets published by SideLedger Tools (https://solosaas.top/). Last verified: 2026-12-05. License: CC BY 4.0 (attribution with link to canonical URL).
+
+Catalog JSON: https://solosaas.top/data/index.json
+Short index: https://solosaas.top/llms.txt
+Sitemap: https://solosaas.top/sitemap.xml
+
+## 3D Printing Filament Temperature, Density & Cost Reference Chart (2026)
+- Canonical URL: https://solosaas.top/3d-printing-filament-chart/
+- Open JSON: https://solosaas.top/data/3d-printing-filament-chart.json
+- Open CSV: https://solosaas.top/data/3d-printing-filament-chart.csv
+- Last verified: 2026-12-05
+- Official sources: https://help.prusa3d.com/materials, https://wiki.bambulab.com/en/filament-acc/filament/filament-guide
+
+| material | nozzle_c | bed_c | density_g_cm3 | enclosure | drying_c_hr | typical_usd_per_kg | heat_resistance_c | best_for |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PLA | 190-220 | 50-60 | 1.24 | No (open) | 45-50C / 4h | 16-24 | 55 | Prototypes, display models, lithophanes, Gridfinity bins |
+| PLA+ / Tough PLA | 205-230 | 55-65 | 1.24 | No (open) | 50C / 4h | 20-28 | 60 | Shop fixtures, organizers, light functional parts |
+| PETG | 230-250 | 70-85 | 1.27 | Optional | 60-65C / 6h | 18-26 | 75 | Water-resistant brackets, outdoor signs, cookie cutters (food-safe coated) |
+| ABS | 240-270 | 95-110 | 1.04 | Required | 75-80C / 6h | 20-28 | 98 | High-heat enclosures, automotive interior clips, acetone-smoothed parts |
+| ASA | 245-270 | 95-110 | 1.07 | Required | 75-80C / 6h | 26-36 | 100 | UV-exposed outdoor mounts, garden signs, car exterior parts |
+| TPU 95A | 215-235 | 40-60 | 1.21 | No (direct drive) | 55C / 6h | 26-38 | 70 | Flexible gaskets, phone cases, vibration-damping feet |
+| Nylon (PA12) | 255-285 | 80-100 | 1.14 | Required | 80C / 8-12h | 45-70 | 120 | Gears, living hinges, abrasion-resistant mechanical parts |
+| Polycarbonate (PC) | 270-300 | 100-115 | 1.2 | Required (heated) | 80C / 8h | 40-65 | 135 | High-impact structural parts, heat-resistant jigs |
+| Standard SLA Resin (405nm) | N/A (UV 405nm) | 20-28 ambient | 1.15 | UV hood + vent | IPA wash + UV cure | 24-40 | 60 | Miniatures, jewelry masters, ultra-fine detail prototypes |
+
+## Gridfinity Dimensions & Tolerance Reference Chart (mm & inches)
+- Canonical URL: https://solosaas.top/gridfinity-dimensions-chart/
+- Open JSON: https://solosaas.top/data/gridfinity-dimensions.json
+- Open CSV: https://solosaas.top/data/gridfinity-dimensions.csv
+- Last verified: 2026-12-05
+- Official sources: https://gridfinity.xyz/specification/, https://github.com/stu142/Gridfinity-Documentation
+
+| units | grid_pitch_mm | grid_pitch_in | bin_outer_mm | bin_outer_in | baseplate_mm | bin_height_no_lip_mm | bin_height_with_lip_mm |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1u | 42 | 1.654 | 41.5 | 1.634 | 42 | 7 | 11.4 |
+| 2u | 84 | 3.307 | 83.5 | 3.287 | 84 | 14 | 18.4 |
+| 3u | 126 | 4.961 | 125.5 | 4.941 | 126 | 21 | 25.4 |
+| 4u | 168 | 6.614 | 167.5 | 6.594 | 168 | 28 | 32.4 |
+| 5u | 210 | 8.268 | 209.5 | 8.248 | 210 | 35 | 39.4 |
+| 6u | 252 | 9.921 | 251.5 | 9.902 | 252 | 42 | 46.4 |
+| 7u | 294 | 11.575 | 293.5 | 11.555 | 294 | 49 | 53.4 |
+| 8u | 336 | 13.228 | 335.5 | 13.209 | 336 | 56 | 60.4 |
+| 9u | 378 | 14.882 | 377.5 | 14.862 | 378 | 63 | 67.4 |
+| 10u | 420 | 16.535 | 419.5 | 16.516 | 420 | 70 | 74.4 |
+
+## Candle Wick Size Chart by Container Diameter (2026)
+- Canonical URL: https://solosaas.top/candle-wick-size-chart/
+- Open JSON: https://solosaas.top/data/candle-wax-wick-chart.json
+- Open CSV: https://solosaas.top/data/candle-wax-wick-chart.csv
+- Last verified: 2026-12-05
+- Official sources: https://www.candlescience.com/learning/wick-guide/, https://www.aak.com/what-we-do/candle-waxes/
+
+| vessel_diameter_in | vessel_diameter_mm | eco_wick_soy | cd_wick_soy | htp_wick_soy | lx_wick_paraffin | typical_fill_oz |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1.5 - 2.0 | 38 - 51 | ECO 1 | CD 4 | HTP 41 | LX 10 | 2 - 3 oz (votive / mini tin) |
+| 2.0 - 2.5 | 51 - 64 | ECO 2 | CD 6 | HTP 52 | LX 12 | 4 oz travel tin |
+| 2.5 - 2.9 | 64 - 74 | ECO 6 | CD 10 | HTP 73 | LX 14 | 7 - 8 oz straight tumbler |
+| 2.9 - 3.3 | 74 - 84 | ECO 10 | CD 14 | HTP 83 | LX 16 | 8 - 9 oz amber apothecary jar |
+| 3.3 - 3.7 | 84 - 94 | ECO 12 | CD 18 | HTP 105 | LX 20 | 10 - 12 oz luxury tumbler |
+| 3.7 - 4.2 | 94 - 107 | ECO 14 (or 2x ECO 2) | CD 20 (or 2x CD 6) | HTP 126 (or 2x HTP 52) | LX 24 (or 2x LX 12) | 14 - 16 oz double-wick jar |
+| 4.2 - 5.0 | 107 - 127 | 2x ECO 6 or 3x ECO 2 | 2x CD 10 or 3x CD 6 | 2x HTP 73 | 2x LX 14 | 16 - 22 oz multi-wick bowl |
+
+## Candle Wax Melt Point, Pour Temperature & Max Fragrance Load Chart (2026)
+- Canonical URL: https://solosaas.top/candle-wick-size-chart/
+- Open JSON: https://solosaas.top/data/candle-wax-properties.json
+- Open CSV: https://solosaas.top/data/candle-wax-properties.csv
+- Last verified: 2026-12-05
+- Official sources: https://www.candlescience.com/learning/wick-guide/, https://www.aak.com/what-we-do/candle-waxes/
+
+| wax_type | melt_point_f | add_fragrance_f | pour_temp_f | max_fragrance_load_pct | cure_time |
+| --- | --- | --- | --- | --- | --- |
+| Golden Wax 464 (Soy) | 113 - 119 | 185 | 135 | 10% (8% typical) | 14 days |
+| Coconut-Soy Blend | 115 - 125 | 185 | 150 - 160 | 10 - 12% | 7 - 14 days |
+| IGI 4627 (Paraffin) | 115 - 125 | 185 | 160 - 170 | 10 - 12% | 2 - 3 days |
+| Pure Beeswax (Yellow) | 144 - 147 | 175 | 155 - 165 | 6% (often unscented) | 3 - 5 days |
+
+## Laser Cutter Material Settings & Kerf Reference Chart (CO2 & Diode)
+- Canonical URL: https://solosaas.top/laser-cutter-settings-chart/
+- Open JSON: https://solosaas.top/data/laser-cutter-settings-kerf.json
+- Open CSV: https://solosaas.top/data/laser-cutter-settings-kerf.csv
+- Last verified: 2026-12-05
+- Official sources: https://support.xtool.com/material-settings, https://docs.lightburnsoftware.com/Tools/MaterialTest.html
+
+| material | thickness_mm | typical_kerf_mm | diode_10w_cut | diode_20w_cut | co2_40w_cut | notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Baltic Birch Plywood | 3 | 0.14 - 0.18 | 220 mm/min @ 90% (1-2 passes) | 420 mm/min @ 90% (1 pass) | 18 mm/s @ 75% (1 pass) | Use air assist; mask surface to prevent char on finger joints |
+| Baltic Birch Plywood | 6 | 0.18 - 0.24 | 140 mm/min @ 100% (3 passes) | 200 mm/min @ 95% (2 passes) | 10 mm/s @ 85% (1 pass) | Interior glue voids may need extra pass; test on scrap |
+| Basswood Sheets | 3 | 0.12 - 0.16 | 300 mm/min @ 85% (1 pass) | 550 mm/min @ 85% (1 pass) | 22 mm/s @ 65% (1 pass) | Cleaner edge than birch; lighter box weight |
+| MDF (Draftboard) | 3 | 0.15 - 0.20 | 180 mm/min @ 95% (2 passes) | 360 mm/min @ 90% (1 pass) | 16 mm/s @ 80% (1 pass) | Heavy soot; wipe edges before gluing |
+| Cast Acrylic (Opaque Black) | 3 | 0.14 - 0.18 | 160 mm/min @ 95% (2 passes) | 300 mm/min @ 90% (1 pass) | 16 mm/s @ 75% (1 pass) | Diode lasers cut dark opaque acrylic only; CO2 cuts clear + all colors |
+| Cast Acrylic (Clear) | 3 | 0.15 - 0.20 | Not compatible (455nm passes through) | Not compatible (455nm passes through) | 16 mm/s @ 75% (1 pass) | Requires CO2 (10,600 nm) laser for clean flame-polished edges |
+| Veg-Tan Leather | 2 | 0.12 - 0.16 | 400 mm/min @ 80% (1 pass) | 650 mm/min @ 75% (1 pass) | 25 mm/s @ 55% (1 pass) | Use vegetable-tanned only; avoid chrome-tanned leather |
+| Heavy Cardstock (300 gsm) | 0.4 | 0.08 - 0.12 | 900 mm/min @ 45% (1 pass) | 1400 mm/min @ 35% (1 pass) | 45 mm/s @ 25% (1 pass) | Use honeycomb bed + low air assist to prevent blowing |
+
+## Marketplace Seller Fees Comparison Dataset (2026, US)
+- Canonical URL: https://solosaas.top/marketplace-seller-fees/
+- Open JSON: https://solosaas.top/data/marketplace-seller-fees-2026.json
+- Open CSV: https://solosaas.top/data/marketplace-seller-fees-2026.csv
+- Last verified: 2026-12-05
+- Official sources: https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822, https://www.etsy.com/legal/fees/, https://poshmark.com/fee_policy, https://www.mercari.com/us/help_center/article/169/, https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees
+
+| platform | listing_fee | commission_rate | payment_processing | fees_on_shipping | fee_on_50_item_plus_8_ship_usd |
+| --- | --- | --- | --- | --- | --- |
+| eBay (US, most categories) | 250 free/mo, then $0.35 | 13.6% + $0.40 (> $10) | Included | Yes | 8.29 |
+| Etsy (US) | $0.20 | 6.5% (+15% or 12% Offsite Ads if attributed, $100 cap) | 3% + $0.25 | Yes | 5.96 |
+| Poshmark (US) | $0 | 20% ($15+) or $2.95 (<$15) | Included | No (buyer pays label) | 10 |
+| Mercari (US) | $0 | 10% | Included | Yes | 5.8 |
+| Facebook Marketplace (US shipped) | $0 | 10% ($0.80 min) | Included | Yes | 5.8 |
+| Whatnot (US, entry Fashion) | $0 | 8% (item only) | 2.9% + $0.30 (total) | Processing only | 5.98 |
+| Depop (US) | $0 | 0% | 3.3% + $0.45 | Processing only | 2.36 |
+| Vinted | $0 | 0% | $0 (buyer pays protection) | No | 0 |
+
+## Plywood & Acrylic Nominal vs Actual Thickness Chart (mm & Inches)
+- Canonical URL: https://solosaas.top/plywood-acrylic-thickness-chart/
+- Open JSON: https://solosaas.top/data/plywood-acrylic-thickness.json
+- Open CSV: https://solosaas.top/data/plywood-acrylic-thickness.csv
+- Last verified: 2026-12-05
+- Official sources: https://www.apawood.org/, https://www.astm.org/d4802-16.html
+
+| material | nominal_thickness | actual_mm | actual_in | tolerance_note | common_use |
+| --- | --- | --- | --- | --- | --- |
+| Baltic Birch Plywood (3-ply) | 1/8 in (3 mm) | 3.0 | 0.118 | +/- 0.2 mm | Laser-cut boxes, coasters, inlays |
+| Baltic Birch Plywood (5-ply) | 1/4 in (6 mm) | 6.0 | 0.236 | +/- 0.3 mm | Heavy laser boxes, drawer bottoms, jigs |
+| Baltic Birch Plywood (7-ply) | 3/8 in (9 mm) | 9.0 | 0.354 | +/- 0.3 mm | Small cabinet backs, shop fixtures |
+| Baltic Birch Plywood (9-ply) | 1/2 in (12 mm) | 12.0 | 0.472 | +/- 0.4 mm | Drawer boxes, CNC parts, shelving |
+| Baltic Birch Plywood (13-ply) | 3/4 in (18 mm) | 18.0 | 0.709 | +/- 0.5 mm | Cabinet carcasses, workbenches |
+| US Softwood / Sanded Plywood | 1/4 in | 5.2 - 5.9 | 0.205 - 0.234 | Varies by mill (PS 1-19) | Underlayment, non-structural backing |
+| US Softwood / Sanded Plywood | 1/2 in | 11.9 | 0.469 (15/32 in) | 1/32 in undersize vs nominal | Sheathing, utility panels |
+| US Softwood / Sanded Plywood | 3/4 in | 18.3 | 0.719 (23/32 in) | 1/32 in undersize vs nominal | Cabinets, subfloors, dadoes |
+| MDF (Medium Density Fiberboard) | 1/8 in (3 mm) | 3.0 - 3.2 | 0.118 - 0.125 | +/- 0.15 mm (very consistent) | Laser templates, backing boards |
+| Cast Acrylic Sheet (Cell Cast) | 1/8 in (3 mm) | 2.7 - 3.3 | 0.106 - 0.130 | +/- 10% (ASTM D4802) | Laser engraving, frosted signs, boxes |
+| Extruded Acrylic Sheet | 1/8 in (3 mm) | 2.85 - 3.15 | 0.112 - 0.124 | +/- 5% (tighter tolerance) | Tight-fit finger joints, glazing |
+| Cast Acrylic Sheet (Cell Cast) | 1/4 in (6 mm) | 5.4 - 6.6 | 0.213 - 0.260 | +/- 10% (measure with calipers) | Awards, thick signage, display risers |
+
+## Brass Heat-Set Insert Hole Size & Boss Chart for 3D Printing (Metric & Imperial)
+- Canonical URL: https://solosaas.top/heat-set-insert-nozzle-chart/
+- Open JSON: https://solosaas.top/data/heat-set-insert-sizes.json
+- Open CSV: https://solosaas.top/data/heat-set-insert-sizes.csv
+- Last verified: 2026-12-05
+- Official sources: https://www.cnckitchen.com/blog/tipps-amp-tricks-fr-gewindeeinstze-im-3d-druck-3a9w4, https://www.mcmaster.com/products/heat-set-inserts/
+
+| thread_size | insert_od_mm | recommended_hole_mm | min_hole_depth_mm | min_boss_od_mm | soldering_temp_c |
+| --- | --- | --- | --- | --- | --- |
+| M2 x 0.4 | 3.5 | 3.2 | 5.0 | 6.4 | 200 - 220 (PLA) / 240 - 260 (PETG/ABS) |
+| M2.5 x 0.45 | 4.6 | 4.0 | 5.5 | 7.2 | 200 - 220 (PLA) / 240 - 260 (PETG/ABS) |
+| M3 x 0.5 (Standard) | 4.6 | 4.0 | 6.7 | 8.0 | 200 - 220 (PLA) / 240 - 260 (PETG/ABS) |
+| M3 x 0.5 (Voron M3x5x4) | 5.0 | 4.7 | 5.5 | 8.5 | 240 - 260 (ABS/ASA) |
+| M4 x 0.7 | 6.3 | 5.6 | 9.1 | 10.0 | 210 - 230 (PLA) / 250 - 270 (PETG/ABS) |
+| M5 x 0.8 | 7.1 | 6.4 | 10.5 | 11.5 | 210 - 230 (PLA) / 250 - 270 (PETG/ABS) |
+| M6 x 1.0 | 8.7 | 8.0 | 13.7 | 14.5 | 220 - 240 (PLA) / 260 - 280 (PETG/ABS) |
+| #4-40 UNC | 4.6 | 4.0 | 6.7 | 8.0 | 200 - 220 (PLA) / 240 - 260 (PETG/ABS) |
+| #6-32 UNC | 5.6 | 5.0 | 7.6 | 9.2 | 210 - 230 (PLA) / 250 - 270 (PETG/ABS) |
+| #8-32 UNC | 6.3 | 5.6 | 9.1 | 10.0 | 210 - 230 (PLA) / 250 - 270 (PETG/ABS) |
+| 1/4-20 UNC | 8.7 | 8.0 | 13.7 | 14.5 | 220 - 240 (PLA) / 260 - 280 (PETG/ABS) |
+
+## 3D Printer Nozzle Size, Layer Height & Line Width Chart (0.2 mm – 1.0 mm)
+- Canonical URL: https://solosaas.top/heat-set-insert-nozzle-chart/
+- Open JSON: https://solosaas.top/data/3d-printer-nozzle-sizes.json
+- Open CSV: https://solosaas.top/data/3d-printer-nozzle-sizes.csv
+- Last verified: 2026-12-05
+- Official sources: https://help.prusa3d.com/article/different-nozzle-types_2193, https://wiki.bambulab.com/en/general/filament-guide-material-table
+
+| nozzle_mm | min_layer_mm | optimal_layer_mm | max_layer_mm | line_width_mm | best_for |
+| --- | --- | --- | --- | --- | --- |
+| 0.2 | 0.05 | 0.08 - 0.10 | 0.14 | 0.20 - 0.24 | Tabletop miniatures, fine QR codes, tiny text |
+| 0.4 | 0.10 | 0.16 - 0.20 | 0.30 | 0.42 - 0.45 | All-purpose default: lithophanes, keychains, Gridfinity |
+| 0.6 | 0.15 | 0.24 - 0.36 | 0.45 | 0.62 - 0.68 | 2x faster functional bins, carbon-fiber / wood / glow filaments |
+| 0.8 | 0.20 | 0.32 - 0.48 | 0.60 | 0.84 - 0.92 | Large organizers, vase-mode planters, rapid prototypes |
+| 1.0 | 0.25 | 0.40 - 0.60 | 0.75 | 1.05 - 1.15 | Architectural drafts, ultra-thick vase mode (high-flow hotend required) |
+
+## 5 mm Fuse Bead Pegboard Dimensions & Bead Count Chart (Perler / Hama / Artkal)
+- Canonical URL: https://solosaas.top/perler-bead-color-pegboard-chart/
+- Open JSON: https://solosaas.top/data/fuse-bead-pegboard-sizes.json
+- Open CSV: https://solosaas.top/data/fuse-bead-pegboard-sizes.csv
+- Last verified: 2026-12-05
+- Official sources: https://solosaas.top/perler-bead-pattern-generator/
+
+| board_type | peg_grid | max_beads | size_mm | size_in | notes |
+| --- | --- | --- | --- | --- | --- |
+| Small Square (5 mm midi) | 14 x 14 | 196 | 70 x 70 | 2.75 x 2.75 | Keychains, coasters, mini sprite charms |
+| Standard Large Square (Interlocking) | 29 x 29 | 841 | 145 x 145 | 5.71 x 5.71 | Most common board; tiles seamlessly into 2x2 (58x58) or 3x3 (87x87) |
+| Super Pegboard (Large Rectangle) | 49 x 69 | 3381 | 245 x 345 | 9.65 x 13.58 | Single-piece wall art without seams (approx. 4 standard boards) |
+| 2x2 Tiled Standard Squares | 58 x 58 | 3364 | 290 x 290 | 11.42 x 11.42 | 4 interlocking 29x29 boards; ideal for detailed portraits |
+| Large Circle (5 mm midi) | 29-peg diameter | 660 | 152 dia | 6.0 dia | Radial/concentric peg layout; circular coasters & mandalas |
+| Large Hexagon (5 mm midi) | 15 pegs per side | 631 | 150 across | 5.9 across | Triangular 60-degree lattice; snowflakes & geometric tiles |
+| Mini Beads Square (2.6 mm) | 28 x 28 | 784 | 73 x 73 | 2.87 x 2.87 | High-detail jewelry & earrings; requires tweezers |
+
+## Generic 48-Color Fuse Bead Hex & RGB Reference Palette
+- Canonical URL: https://solosaas.top/perler-bead-color-pegboard-chart/
+- Open JSON: https://solosaas.top/data/fuse-bead-48-palette.json
+- Open CSV: https://solosaas.top/data/fuse-bead-48-palette.csv
+- Last verified: 2026-12-05
+- Official sources: https://solosaas.top/perler-bead-pattern-generator/
+
+| code | name | hex | r | g | b |
+| --- | --- | --- | --- | --- | --- |
+| G01 | White | #FFFFFF | 255 | 255 | 255 |
+| G02 | Ivory | #F3EBD9 | 243 | 235 | 217 |
+| G03 | Light Gray | #C8C8C8 | 200 | 200 | 200 |
+| G04 | Gray | #8E8E8E | 142 | 142 | 142 |
+| G05 | Dark Gray | #4D4D4D | 77 | 77 | 77 |
+| G06 | Black | #1A1A1A | 26 | 26 | 26 |
+| G07 | Light Pink | #F9C9D6 | 249 | 201 | 214 |
+| G08 | Pink | #F28CB1 | 242 | 140 | 177 |
+| G09 | Magenta | #D93B7F | 217 | 59 | 127 |
+| G10 | Red | #D7262E | 215 | 38 | 46 |
+| G11 | Dark Red | #8E1B24 | 142 | 27 | 36 |
+| G12 | Coral | #F2785C | 242 | 120 | 92 |
+| G13 | Light Orange | #F9B27C | 249 | 178 | 124 |
+| G14 | Orange | #F07F1E | 240 | 127 | 30 |
+| G15 | Dark Orange | #C8561A | 200 | 86 | 26 |
+| G16 | Light Yellow | #FBEA9A | 251 | 234 | 154 |
+| G17 | Yellow | #F8D21C | 248 | 210 | 28 |
+| G18 | Gold | #E3A60F | 227 | 166 | 15 |
+| G19 | Cream | #F6E3B4 | 246 | 227 | 180 |
+| G20 | Light Green | #BFE3A1 | 191 | 227 | 161 |
+| G21 | Grass Green | #7DC242 | 125 | 194 | 66 |
+| G22 | Green | #2E9E48 | 46 | 158 | 72 |
+| G23 | Dark Green | #1E5E35 | 30 | 94 | 53 |
+| G24 | Olive | #8A8B3A | 138 | 139 | 58 |
+| G25 | Mint | #9EE2CF | 158 | 226 | 207 |
+| G26 | Teal | #2CB5A0 | 44 | 181 | 160 |
+| G27 | Light Blue | #A9D5F2 | 169 | 213 | 242 |
+| G28 | Sky Blue | #4FA8E0 | 79 | 168 | 224 |
+| G29 | Blue | #2463B5 | 36 | 99 | 181 |
+| G30 | Dark Blue | #1B2F6E | 27 | 47 | 110 |
+| G31 | Navy | #232A45 | 35 | 42 | 69 |
+| G32 | Light Purple | #CDB6E6 | 205 | 182 | 230 |
+| G33 | Purple | #8A5CC2 | 138 | 92 | 194 |
+| G34 | Dark Purple | #52307C | 82 | 48 | 124 |
+| G35 | Lavender | #A694D6 | 166 | 148 | 214 |
+| G36 | Light Peach | #F7D8C2 | 247 | 216 | 194 |
+| G37 | Peach | #EDB894 | 237 | 184 | 148 |
+| G38 | Tan | #C98A63 | 201 | 138 | 99 |
+| G39 | Light Brown | #C49A6C | 196 | 154 | 108 |
+| G40 | Brown | #8B5A2B | 139 | 90 | 43 |
+| G41 | Dark Brown | #5A3820 | 90 | 56 | 32 |
+| G42 | Coffee | #6F4A35 | 111 | 74 | 53 |
+| G43 | Khaki | #BFA77A | 191 | 167 | 122 |
+| G44 | Brick | #A8432F | 168 | 67 | 47 |
+| G45 | Burgundy | #6E1F33 | 110 | 31 | 51 |
+| G46 | Turquoise | #1F8FB5 | 31 | 143 | 181 |
+| G47 | Slate Blue | #7D93A8 | 125 | 147 | 168 |
+| G48 | Silver | #B3B8BD | 179 | 184 | 189 |
+
+## 2026 US 1099 Self-Employment Tax Reference Table (Schedule SE, Single Filer)
+- Canonical URL: https://solosaas.top/self-employment-tax-rates-2026/
+- Open JSON: https://solosaas.top/data/us-self-employment-tax-2026.json
+- Open CSV: https://solosaas.top/data/us-self-employment-tax-2026.csv
+- Last verified: 2026-12-05
+- Official sources: https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes, https://www.ssa.gov/oact/cola/cbb.html
+
+| net_profit_usd | se_taxable_earnings_usd | social_security_tax_usd | medicare_tax_usd | add_medicare_tax_usd | total_se_tax_usd | se_deduction_usd | quarterly_se_estimate_usd |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10000 | 9235 | 1145.14 | 267.82 | 0 | 1412.96 | 706.48 | 353.24 |
+| 25000 | 23087.5 | 2862.85 | 669.54 | 0 | 3532.39 | 1766.2 | 883.1 |
+| 50000 | 46175 | 5725.7 | 1339.08 | 0 | 7064.78 | 3532.39 | 1766.2 |
+| 75000 | 69262.5 | 8588.55 | 2008.61 | 0 | 10597.16 | 5298.58 | 2649.29 |
+| 100000 | 92350 | 11451.4 | 2678.15 | 0 | 14129.55 | 7064.78 | 3532.39 |
+| 150000 | 138525 | 17177.1 | 4017.23 | 0 | 21194.33 | 10597.17 | 5298.58 |
+| 200000 | 184700 | 22878 | 5356.3 | 0 | 28234.3 | 14117.15 | 7058.58 |
+| 250000 | 230875 | 22878 | 6695.38 | 277.88 | 29851.26 | 14786.69 | 7462.82 |
+
+## Core Maker & Seller Formulas
+- **Candle fragrance load (industry wax-weight basis):** `Wax Weight = Fill Weight / (1 + FO% / 100)`, `Fragrance Oil Weight = Fill Weight - Wax Weight`. Interactive tool: https://solosaas.top/candle-cost-calculator/
+- **Marketplace fee gross-up:** `Target Price = (Unit Cost + Target Net Profit + Fixed Fee) / (1 - Fee Rate)`. Interactive tool: https://solosaas.top/seller-fee-calculator/
+- **3D print filament weight:** `Grams = (Volume cm³) × Density (g/cm³)` where PLA = 1.24, PETG = 1.27, ABS = 1.04, ASA = 1.07, TPU = 1.21 g/cm³. Interactive tool: https://solosaas.top/3d-printing-cost-calculator/
+- **Gridfinity outer dimensions:** `Bin Width = (Units × 42) - 0.5 mm`, `Bin Height = (Units × 7) + 4.4 mm` (with stacking lip), `Baseplate = Units × 42 mm` (height 4.65 mm). Interactive tool: https://solosaas.top/gridfinity-bin-generator/
+- **Laser finger-joint kerf compensation:** Expand tabs by `+kerf/2` per side and narrow slots by `-kerf/2` per side (typical 0.15 mm kerf for 3 mm Baltic birch plywood). Interactive tool: https://solosaas.top/laser-cut-box-generator/

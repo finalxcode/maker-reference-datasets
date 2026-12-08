@@ -1,0 +1,83 @@
+{
+  "id": "marketplace-seller-fees-2026",
+  "title": "Marketplace Seller Fees Comparison Dataset (2026, US)",
+  "canonicalUrl": "https://solosaas.top/marketplace-seller-fees/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Side-by-side 2026 US seller fees for eBay, Etsy, Poshmark, Mercari, Facebook Marketplace, Whatnot, Depop, and Vinted with official source links.",
+  "sources": [
+    "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+    "https://www.etsy.com/legal/fees/",
+    "https://poshmark.com/fee_policy",
+    "https://www.mercari.com/us/help_center/article/169/",
+    "https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees"
+  ],
+  "rowCount": 8,
+  "rows": [
+    {
+      "platform": "eBay (US, most categories)",
+      "listing_fee": "250 free/mo, then $0.35",
+      "commission_rate": "13.6% + $0.40 (> $10)",
+      "payment_processing": "Included",
+      "fees_on_shipping": "Yes",
+      "fee_on_50_item_plus_8_ship_usd": 8.29
+    },
+    {
+      "platform": "Etsy (US)",
+      "listing_fee": "$0.20",
+      "commission_rate": "6.5% (+15% or 12% Offsite Ads if attributed, $100 cap)",
+      "payment_processing": "3% + $0.25",
+      "fees_on_shipping": "Yes",
+      "fee_on_50_item_plus_8_ship_usd": 5.96
+    },
+    {
+      "platform": "Poshmark (US)",
+      "listing_fee": "$0",
+      "commission_rate": "20% ($15+) or $2.95 (<$15)",
+      "payment_processing": "Included",
+      "fees_on_shipping": "No (buyer pays label)",
+      "fee_on_50_item_plus_8_ship_usd": 10
+    },
+    {
+      "platform": "Mercari (US)",
+      "listing_fee": "$0",
+      "commission_rate": "10%",
+      "payment_processing": "Included",
+      "fees_on_shipping": "Yes",
+      "fee_on_50_item_plus_8_ship_usd": 5.8
+    },
+    {
+      "platform": "Facebook Marketplace (US shipped)",
+      "listing_fee": "$0",
+      "commission_rate": "10% ($0.80 min)",
+      "payment_processing": "Included",
+      "fees_on_shipping": "Yes",
+      "fee_on_50_item_plus_8_ship_usd": 5.8
+    },
+    {
+      "platform": "Whatnot (US, entry Fashion)",
+      "listing_fee": "$0",
+      "commission_rate": "8% (item only)",
+      "payment_processing": "2.9% + $0.30 (total)",
+      "fees_on_shipping": "Processing only",
+      "fee_on_50_item_plus_8_ship_usd": 5.98
+    },
+    {
+      "platform": "Depop (US)",
+      "listing_fee": "$0",
+      "commission_rate": "0%",
+      "payment_processing": "3.3% + $0.45",
+      "fees_on_shipping": "Processing only",
+      "fee_on_50_item_plus_8_ship_usd": 2.36
+    },
+    {
+      "platform": "Vinted",
+      "listing_fee": "$0",
+      "commission_rate": "0%",
+      "payment_processing": "$0 (buyer pays protection)",
+      "fees_on_shipping": "No",
+      "fee_on_50_item_plus_8_ship_usd": 0
+    }
+  ]
+}

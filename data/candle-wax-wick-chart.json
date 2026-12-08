@@ -1,0 +1,79 @@
+{
+  "id": "candle-wax-wick-chart",
+  "title": "Candle Wick Size Chart by Container Diameter (2026)",
+  "canonicalUrl": "https://solosaas.top/candle-wick-size-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "ECO, CD, HTP, and LX wick starting sizes by container diameter (inches and mm) and typical wax fill weight.",
+  "sources": [
+    "https://www.candlescience.com/learning/wick-guide/",
+    "https://www.aak.com/what-we-do/candle-waxes/"
+  ],
+  "rowCount": 7,
+  "rows": [
+    {
+      "vessel_diameter_in": "1.5 - 2.0",
+      "vessel_diameter_mm": "38 - 51",
+      "eco_wick_soy": "ECO 1",
+      "cd_wick_soy": "CD 4",
+      "htp_wick_soy": "HTP 41",
+      "lx_wick_paraffin": "LX 10",
+      "typical_fill_oz": "2 - 3 oz (votive / mini tin)"
+    },
+    {
+      "vessel_diameter_in": "2.0 - 2.5",
+      "vessel_diameter_mm": "51 - 64",
+      "eco_wick_soy": "ECO 2",
+      "cd_wick_soy": "CD 6",
+      "htp_wick_soy": "HTP 52",
+      "lx_wick_paraffin": "LX 12",
+      "typical_fill_oz": "4 oz travel tin"
+    },
+    {
+      "vessel_diameter_in": "2.5 - 2.9",
+      "vessel_diameter_mm": "64 - 74",
+      "eco_wick_soy": "ECO 6",
+      "cd_wick_soy": "CD 10",
+      "htp_wick_soy": "HTP 73",
+      "lx_wick_paraffin": "LX 14",
+      "typical_fill_oz": "7 - 8 oz straight tumbler"
+    },
+    {
+      "vessel_diameter_in": "2.9 - 3.3",
+      "vessel_diameter_mm": "74 - 84",
+      "eco_wick_soy": "ECO 10",
+      "cd_wick_soy": "CD 14",
+      "htp_wick_soy": "HTP 83",
+      "lx_wick_paraffin": "LX 16",
+      "typical_fill_oz": "8 - 9 oz amber apothecary jar"
+    },
+    {
+      "vessel_diameter_in": "3.3 - 3.7",
+      "vessel_diameter_mm": "84 - 94",
+      "eco_wick_soy": "ECO 12",
+      "cd_wick_soy": "CD 18",
+      "htp_wick_soy": "HTP 105",
+      "lx_wick_paraffin": "LX 20",
+      "typical_fill_oz": "10 - 12 oz luxury tumbler"
+    },
+    {
+      "vessel_diameter_in": "3.7 - 4.2",
+      "vessel_diameter_mm": "94 - 107",
+      "eco_wick_soy": "ECO 14 (or 2x ECO 2)",
+      "cd_wick_soy": "CD 20 (or 2x CD 6)",
+      "htp_wick_soy": "HTP 126 (or 2x HTP 52)",
+      "lx_wick_paraffin": "LX 24 (or 2x LX 12)",
+      "typical_fill_oz": "14 - 16 oz double-wick jar"
+    },
+    {
+      "vessel_diameter_in": "4.2 - 5.0",
+      "vessel_diameter_mm": "107 - 127",
+      "eco_wick_soy": "2x ECO 6 or 3x ECO 2",
+      "cd_wick_soy": "2x CD 10 or 3x CD 6",
+      "htp_wick_soy": "2x HTP 73",
+      "lx_wick_paraffin": "2x LX 14",
+      "typical_fill_oz": "16 - 22 oz multi-wick bowl"
+    }
+  ]
+}

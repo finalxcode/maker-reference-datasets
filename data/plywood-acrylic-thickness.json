@@ -1,0 +1,112 @@
+{
+  "id": "plywood-acrylic-thickness",
+  "title": "Plywood & Acrylic Nominal vs Actual Thickness Chart (mm & Inches)",
+  "canonicalUrl": "https://solosaas.top/plywood-acrylic-thickness-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Nominal vs actual thickness in millimeters and inches for Baltic birch plywood, softwood construction plywood, MDF, cast acrylic, and extruded acrylic for laser cutting and woodworking.",
+  "sources": [
+    "https://www.apawood.org/",
+    "https://www.astm.org/d4802-16.html"
+  ],
+  "rowCount": 12,
+  "rows": [
+    {
+      "material": "Baltic Birch Plywood (3-ply)",
+      "nominal_thickness": "1/8 in (3 mm)",
+      "actual_mm": "3.0",
+      "actual_in": "0.118",
+      "tolerance_note": "+/- 0.2 mm",
+      "common_use": "Laser-cut boxes, coasters, inlays"
+    },
+    {
+      "material": "Baltic Birch Plywood (5-ply)",
+      "nominal_thickness": "1/4 in (6 mm)",
+      "actual_mm": "6.0",
+      "actual_in": "0.236",
+      "tolerance_note": "+/- 0.3 mm",
+      "common_use": "Heavy laser boxes, drawer bottoms, jigs"
+    },
+    {
+      "material": "Baltic Birch Plywood (7-ply)",
+      "nominal_thickness": "3/8 in (9 mm)",
+      "actual_mm": "9.0",
+      "actual_in": "0.354",
+      "tolerance_note": "+/- 0.3 mm",
+      "common_use": "Small cabinet backs, shop fixtures"
+    },
+    {
+      "material": "Baltic Birch Plywood (9-ply)",
+      "nominal_thickness": "1/2 in (12 mm)",
+      "actual_mm": "12.0",
+      "actual_in": "0.472",
+      "tolerance_note": "+/- 0.4 mm",
+      "common_use": "Drawer boxes, CNC parts, shelving"
+    },
+    {
+      "material": "Baltic Birch Plywood (13-ply)",
+      "nominal_thickness": "3/4 in (18 mm)",
+      "actual_mm": "18.0",
+      "actual_in": "0.709",
+      "tolerance_note": "+/- 0.5 mm",
+      "common_use": "Cabinet carcasses, workbenches"
+    },
+    {
+      "material": "US Softwood / Sanded Plywood",
+      "nominal_thickness": "1/4 in",
+      "actual_mm": "5.2 - 5.9",
+      "actual_in": "0.205 - 0.234",
+      "tolerance_note": "Varies by mill (PS 1-19)",
+      "common_use": "Underlayment, non-structural backing"
+    },
+    {
+      "material": "US Softwood / Sanded Plywood",
+      "nominal_thickness": "1/2 in",
+      "actual_mm": "11.9",
+      "actual_in": "0.469 (15/32 in)",
+      "tolerance_note": "1/32 in undersize vs nominal",
+      "common_use": "Sheathing, utility panels"
+    },
+    {
+      "material": "US Softwood / Sanded Plywood",
+      "nominal_thickness": "3/4 in",
+      "actual_mm": "18.3",
+      "actual_in": "0.719 (23/32 in)",
+      "tolerance_note": "1/32 in undersize vs nominal",
+      "common_use": "Cabinets, subfloors, dadoes"
+    },
+    {
+      "material": "MDF (Medium Density Fiberboard)",
+      "nominal_thickness": "1/8 in (3 mm)",
+      "actual_mm": "3.0 - 3.2",
+      "actual_in": "0.118 - 0.125",
+      "tolerance_note": "+/- 0.15 mm (very consistent)",
+      "common_use": "Laser templates, backing boards"
+    },
+    {
+      "material": "Cast Acrylic Sheet (Cell Cast)",
+      "nominal_thickness": "1/8 in (3 mm)",
+      "actual_mm": "2.7 - 3.3",
+      "actual_in": "0.106 - 0.130",
+      "tolerance_note": "+/- 10% (ASTM D4802)",
+      "common_use": "Laser engraving, frosted signs, boxes"
+    },
+    {
+      "material": "Extruded Acrylic Sheet",
+      "nominal_thickness": "1/8 in (3 mm)",
+      "actual_mm": "2.85 - 3.15",
+      "actual_in": "0.112 - 0.124",
+      "tolerance_note": "+/- 5% (tighter tolerance)",
+      "common_use": "Tight-fit finger joints, glazing"
+    },
+    {
+      "material": "Cast Acrylic Sheet (Cell Cast)",
+      "nominal_thickness": "1/4 in (6 mm)",
+      "actual_mm": "5.4 - 6.6",
+      "actual_in": "0.213 - 0.260",
+      "tolerance_note": "+/- 10% (measure with calipers)",
+      "common_use": "Awards, thick signage, display risers"
+    }
+  ]
+}

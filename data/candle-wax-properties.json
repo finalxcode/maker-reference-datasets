@@ -1,0 +1,48 @@
+{
+  "id": "candle-wax-properties",
+  "title": "Candle Wax Melt Point, Pour Temperature & Max Fragrance Load Chart (2026)",
+  "canonicalUrl": "https://solosaas.top/candle-wick-size-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Melt point, fragrance oil add temperature, pour temperature, maximum fragrance load %, and cure time for Golden Wax 464 soy, coconut-soy blend, IGI 4627 paraffin, and pure beeswax.",
+  "sources": [
+    "https://www.candlescience.com/learning/wick-guide/",
+    "https://www.aak.com/what-we-do/candle-waxes/"
+  ],
+  "rowCount": 4,
+  "rows": [
+    {
+      "wax_type": "Golden Wax 464 (Soy)",
+      "melt_point_f": "113 - 119",
+      "add_fragrance_f": "185",
+      "pour_temp_f": "135",
+      "max_fragrance_load_pct": "10% (8% typical)",
+      "cure_time": "14 days"
+    },
+    {
+      "wax_type": "Coconut-Soy Blend",
+      "melt_point_f": "115 - 125",
+      "add_fragrance_f": "185",
+      "pour_temp_f": "150 - 160",
+      "max_fragrance_load_pct": "10 - 12%",
+      "cure_time": "7 - 14 days"
+    },
+    {
+      "wax_type": "IGI 4627 (Paraffin)",
+      "melt_point_f": "115 - 125",
+      "add_fragrance_f": "185",
+      "pour_temp_f": "160 - 170",
+      "max_fragrance_load_pct": "10 - 12%",
+      "cure_time": "2 - 3 days"
+    },
+    {
+      "wax_type": "Pure Beeswax (Yellow)",
+      "melt_point_f": "144 - 147",
+      "add_fragrance_f": "175",
+      "pour_temp_f": "155 - 165",
+      "max_fragrance_load_pct": "6% (often unscented)",
+      "cure_time": "3 - 5 days"
+    }
+  ]
+}

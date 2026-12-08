@@ -1,0 +1,115 @@
+{
+  "id": "3d-printing-filament-chart",
+  "title": "3D Printing Filament Temperature, Density & Cost Reference Chart (2026)",
+  "canonicalUrl": "https://solosaas.top/3d-printing-filament-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Nozzle temperature, heated bed temperature, density (g/cm3), typical spool price, shrinkage, enclosure requirement, and strength comparison for PLA, PLA+, PETG, ABS, ASA, TPU 95A, Nylon PA12, Polycarbonate, and Standard SLA Resin.",
+  "sources": [
+    "https://help.prusa3d.com/materials",
+    "https://wiki.bambulab.com/en/filament-acc/filament/filament-guide"
+  ],
+  "rowCount": 9,
+  "rows": [
+    {
+      "material": "PLA",
+      "nozzle_c": "190-220",
+      "bed_c": "50-60",
+      "density_g_cm3": 1.24,
+      "enclosure": "No (open)",
+      "drying_c_hr": "45-50C / 4h",
+      "typical_usd_per_kg": "16-24",
+      "heat_resistance_c": "55",
+      "best_for": "Prototypes, display models, lithophanes, Gridfinity bins"
+    },
+    {
+      "material": "PLA+ / Tough PLA",
+      "nozzle_c": "205-230",
+      "bed_c": "55-65",
+      "density_g_cm3": 1.24,
+      "enclosure": "No (open)",
+      "drying_c_hr": "50C / 4h",
+      "typical_usd_per_kg": "20-28",
+      "heat_resistance_c": "60",
+      "best_for": "Shop fixtures, organizers, light functional parts"
+    },
+    {
+      "material": "PETG",
+      "nozzle_c": "230-250",
+      "bed_c": "70-85",
+      "density_g_cm3": 1.27,
+      "enclosure": "Optional",
+      "drying_c_hr": "60-65C / 6h",
+      "typical_usd_per_kg": "18-26",
+      "heat_resistance_c": "75",
+      "best_for": "Water-resistant brackets, outdoor signs, cookie cutters (food-safe coated)"
+    },
+    {
+      "material": "ABS",
+      "nozzle_c": "240-270",
+      "bed_c": "95-110",
+      "density_g_cm3": 1.04,
+      "enclosure": "Required",
+      "drying_c_hr": "75-80C / 6h",
+      "typical_usd_per_kg": "20-28",
+      "heat_resistance_c": "98",
+      "best_for": "High-heat enclosures, automotive interior clips, acetone-smoothed parts"
+    },
+    {
+      "material": "ASA",
+      "nozzle_c": "245-270",
+      "bed_c": "95-110",
+      "density_g_cm3": 1.07,
+      "enclosure": "Required",
+      "drying_c_hr": "75-80C / 6h",
+      "typical_usd_per_kg": "26-36",
+      "heat_resistance_c": "100",
+      "best_for": "UV-exposed outdoor mounts, garden signs, car exterior parts"
+    },
+    {
+      "material": "TPU 95A",
+      "nozzle_c": "215-235",
+      "bed_c": "40-60",
+      "density_g_cm3": 1.21,
+      "enclosure": "No (direct drive)",
+      "drying_c_hr": "55C / 6h",
+      "typical_usd_per_kg": "26-38",
+      "heat_resistance_c": "70",
+      "best_for": "Flexible gaskets, phone cases, vibration-damping feet"
+    },
+    {
+      "material": "Nylon (PA12)",
+      "nozzle_c": "255-285",
+      "bed_c": "80-100",
+      "density_g_cm3": 1.14,
+      "enclosure": "Required",
+      "drying_c_hr": "80C / 8-12h",
+      "typical_usd_per_kg": "45-70",
+      "heat_resistance_c": "120",
+      "best_for": "Gears, living hinges, abrasion-resistant mechanical parts"
+    },
+    {
+      "material": "Polycarbonate (PC)",
+      "nozzle_c": "270-300",
+      "bed_c": "100-115",
+      "density_g_cm3": 1.2,
+      "enclosure": "Required (heated)",
+      "drying_c_hr": "80C / 8h",
+      "typical_usd_per_kg": "40-65",
+      "heat_resistance_c": "135",
+      "best_for": "High-impact structural parts, heat-resistant jigs"
+    },
+    {
+      "material": "Standard SLA Resin (405nm)",
+      "nozzle_c": "N/A (UV 405nm)",
+      "bed_c": "20-28 ambient",
+      "density_g_cm3": 1.15,
+      "enclosure": "UV hood + vent",
+      "drying_c_hr": "IPA wash + UV cure",
+      "typical_usd_per_kg": "24-40",
+      "heat_resistance_c": "60",
+      "best_for": "Miniatures, jewelry masters, ultra-fine detail prototypes"
+    }
+  ]
+}

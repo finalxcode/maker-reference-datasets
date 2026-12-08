@@ -1,0 +1,9 @@
+material,thickness_mm,typical_kerf_mm,diode_10w_cut,diode_20w_cut,co2_40w_cut,notes
+Baltic Birch Plywood,3,0.14 - 0.18,220 mm/min @ 90% (1-2 passes),420 mm/min @ 90% (1 pass),18 mm/s @ 75% (1 pass),Use air assist; mask surface to prevent char on finger joints
+Baltic Birch Plywood,6,0.18 - 0.24,140 mm/min @ 100% (3 passes),200 mm/min @ 95% (2 passes),10 mm/s @ 85% (1 pass),Interior glue voids may need extra pass; test on scrap
+Basswood Sheets,3,0.12 - 0.16,300 mm/min @ 85% (1 pass),550 mm/min @ 85% (1 pass),22 mm/s @ 65% (1 pass),Cleaner edge than birch; lighter box weight
+MDF (Draftboard),3,0.15 - 0.20,180 mm/min @ 95% (2 passes),360 mm/min @ 90% (1 pass),16 mm/s @ 80% (1 pass),Heavy soot; wipe edges before gluing
+Cast Acrylic (Opaque Black),3,0.14 - 0.18,160 mm/min @ 95% (2 passes),300 mm/min @ 90% (1 pass),16 mm/s @ 75% (1 pass),Diode lasers cut dark opaque acrylic only; CO2 cuts clear + all colors
+Cast Acrylic (Clear),3,0.15 - 0.20,Not compatible (455nm passes through),Not compatible (455nm passes through),16 mm/s @ 75% (1 pass),"Requires CO2 (10,600 nm) laser for clean flame-polished edges"
+Veg-Tan Leather,2,0.12 - 0.16,400 mm/min @ 80% (1 pass),650 mm/min @ 75% (1 pass),25 mm/s @ 55% (1 pass),Use vegetable-tanned only; avoid chrome-tanned leather
+Heavy Cardstock (300 gsm),0.4,0.08 - 0.12,900 mm/min @ 45% (1 pass),1400 mm/min @ 35% (1 pass),45 mm/s @ 25% (1 pass),Use honeycomb bed + low air assist to prevent blowing

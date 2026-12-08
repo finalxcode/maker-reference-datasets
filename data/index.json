@@ -1,0 +1,116 @@
+{
+  "publisher": "SideLedger Tools",
+  "site": "https://solosaas.top/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated": "2026-12-05",
+  "datasets": [
+    {
+      "id": "3d-printing-filament-chart",
+      "title": "3D Printing Filament Temperature, Density & Cost Reference Chart (2026)",
+      "pageUrl": "https://solosaas.top/3d-printing-filament-chart/",
+      "jsonUrl": "https://solosaas.top/data/3d-printing-filament-chart.json",
+      "csvUrl": "https://solosaas.top/data/3d-printing-filament-chart.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 9
+    },
+    {
+      "id": "gridfinity-dimensions",
+      "title": "Gridfinity Dimensions & Tolerance Reference Chart (mm & inches)",
+      "pageUrl": "https://solosaas.top/gridfinity-dimensions-chart/",
+      "jsonUrl": "https://solosaas.top/data/gridfinity-dimensions.json",
+      "csvUrl": "https://solosaas.top/data/gridfinity-dimensions.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 10
+    },
+    {
+      "id": "candle-wax-wick-chart",
+      "title": "Candle Wick Size Chart by Container Diameter (2026)",
+      "pageUrl": "https://solosaas.top/candle-wick-size-chart/",
+      "jsonUrl": "https://solosaas.top/data/candle-wax-wick-chart.json",
+      "csvUrl": "https://solosaas.top/data/candle-wax-wick-chart.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 7
+    },
+    {
+      "id": "candle-wax-properties",
+      "title": "Candle Wax Melt Point, Pour Temperature & Max Fragrance Load Chart (2026)",
+      "pageUrl": "https://solosaas.top/candle-wick-size-chart/",
+      "jsonUrl": "https://solosaas.top/data/candle-wax-properties.json",
+      "csvUrl": "https://solosaas.top/data/candle-wax-properties.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 4
+    },
+    {
+      "id": "laser-cutter-settings-kerf",
+      "title": "Laser Cutter Material Settings & Kerf Reference Chart (CO2 & Diode)",
+      "pageUrl": "https://solosaas.top/laser-cutter-settings-chart/",
+      "jsonUrl": "https://solosaas.top/data/laser-cutter-settings-kerf.json",
+      "csvUrl": "https://solosaas.top/data/laser-cutter-settings-kerf.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 8
+    },
+    {
+      "id": "marketplace-seller-fees-2026",
+      "title": "Marketplace Seller Fees Comparison Dataset (2026, US)",
+      "pageUrl": "https://solosaas.top/marketplace-seller-fees/",
+      "jsonUrl": "https://solosaas.top/data/marketplace-seller-fees-2026.json",
+      "csvUrl": "https://solosaas.top/data/marketplace-seller-fees-2026.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 8
+    },
+    {
+      "id": "plywood-acrylic-thickness",
+      "title": "Plywood & Acrylic Nominal vs Actual Thickness Chart (mm & Inches)",
+      "pageUrl": "https://solosaas.top/plywood-acrylic-thickness-chart/",
+      "jsonUrl": "https://solosaas.top/data/plywood-acrylic-thickness.json",
+      "csvUrl": "https://solosaas.top/data/plywood-acrylic-thickness.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 12
+    },
+    {
+      "id": "heat-set-insert-sizes",
+      "title": "Brass Heat-Set Insert Hole Size & Boss Chart for 3D Printing (Metric & Imperial)",
+      "pageUrl": "https://solosaas.top/heat-set-insert-nozzle-chart/",
+      "jsonUrl": "https://solosaas.top/data/heat-set-insert-sizes.json",
+      "csvUrl": "https://solosaas.top/data/heat-set-insert-sizes.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 11
+    },
+    {
+      "id": "3d-printer-nozzle-sizes",
+      "title": "3D Printer Nozzle Size, Layer Height & Line Width Chart (0.2 mm – 1.0 mm)",
+      "pageUrl": "https://solosaas.top/heat-set-insert-nozzle-chart/",
+      "jsonUrl": "https://solosaas.top/data/3d-printer-nozzle-sizes.json",
+      "csvUrl": "https://solosaas.top/data/3d-printer-nozzle-sizes.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 5
+    },
+    {
+      "id": "fuse-bead-pegboard-sizes",
+      "title": "5 mm Fuse Bead Pegboard Dimensions & Bead Count Chart (Perler / Hama / Artkal)",
+      "pageUrl": "https://solosaas.top/perler-bead-color-pegboard-chart/",
+      "jsonUrl": "https://solosaas.top/data/fuse-bead-pegboard-sizes.json",
+      "csvUrl": "https://solosaas.top/data/fuse-bead-pegboard-sizes.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 7
+    },
+    {
+      "id": "fuse-bead-48-palette",
+      "title": "Generic 48-Color Fuse Bead Hex & RGB Reference Palette",
+      "pageUrl": "https://solosaas.top/perler-bead-color-pegboard-chart/",
+      "jsonUrl": "https://solosaas.top/data/fuse-bead-48-palette.json",
+      "csvUrl": "https://solosaas.top/data/fuse-bead-48-palette.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 48
+    },
+    {
+      "id": "us-self-employment-tax-2026",
+      "title": "2026 US 1099 Self-Employment Tax Reference Table (Schedule SE, Single Filer)",
+      "pageUrl": "https://solosaas.top/self-employment-tax-rates-2026/",
+      "jsonUrl": "https://solosaas.top/data/us-self-employment-tax-2026.json",
+      "csvUrl": "https://solosaas.top/data/us-self-employment-tax-2026.csv",
+      "dateModified": "2026-12-05",
+      "rowCount": 8
+    }
+  ]
+}

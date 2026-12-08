@@ -1,0 +1,71 @@
+{
+  "id": "fuse-bead-pegboard-sizes",
+  "title": "5 mm Fuse Bead Pegboard Dimensions & Bead Count Chart (Perler / Hama / Artkal)",
+  "canonicalUrl": "https://solosaas.top/perler-bead-color-pegboard-chart/",
+  "publisher": "SideLedger Tools",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-05",
+  "description": "Standard 5 mm midi fuse bead pegboard peg counts, outer dimensions in mm and inches, and maximum bead capacity for square, super, small, circle, hexagon, heart, and star boards.",
+  "sources": [
+    "https://solosaas.top/perler-bead-pattern-generator/"
+  ],
+  "rowCount": 7,
+  "rows": [
+    {
+      "board_type": "Small Square (5 mm midi)",
+      "peg_grid": "14 x 14",
+      "max_beads": 196,
+      "size_mm": "70 x 70",
+      "size_in": "2.75 x 2.75",
+      "notes": "Keychains, coasters, mini sprite charms"
+    },
+    {
+      "board_type": "Standard Large Square (Interlocking)",
+      "peg_grid": "29 x 29",
+      "max_beads": 841,
+      "size_mm": "145 x 145",
+      "size_in": "5.71 x 5.71",
+      "notes": "Most common board; tiles seamlessly into 2x2 (58x58) or 3x3 (87x87)"
+    },
+    {
+      "board_type": "Super Pegboard (Large Rectangle)",
+      "peg_grid": "49 x 69",
+      "max_beads": 3381,
+      "size_mm": "245 x 345",
+      "size_in": "9.65 x 13.58",
+      "notes": "Single-piece wall art without seams (approx. 4 standard boards)"
+    },
+    {
+      "board_type": "2x2 Tiled Standard Squares",
+      "peg_grid": "58 x 58",
+      "max_beads": 3364,
+      "size_mm": "290 x 290",
+      "size_in": "11.42 x 11.42",
+      "notes": "4 interlocking 29x29 boards; ideal for detailed portraits"
+    },
+    {
+      "board_type": "Large Circle (5 mm midi)",
+      "peg_grid": "29-peg diameter",
+      "max_beads": 660,
+      "size_mm": "152 dia",
+      "size_in": "6.0 dia",
+      "notes": "Radial/concentric peg layout; circular coasters & mandalas"
+    },
+    {
+      "board_type": "Large Hexagon (5 mm midi)",
+      "peg_grid": "15 pegs per side",
+      "max_beads": 631,
+      "size_mm": "150 across",
+      "size_in": "5.9 across",
+      "notes": "Triangular 60-degree lattice; snowflakes & geometric tiles"
+    },
+    {
+      "board_type": "Mini Beads Square (2.6 mm)",
+      "peg_grid": "28 x 28",
+      "max_beads": 784,
+      "size_mm": "73 x 73",
+      "size_in": "2.87 x 2.87",
+      "notes": "High-detail jewelry & earrings; requires tweezers"
+    }
+  ]
+}
